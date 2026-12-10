@@ -1,4 +1,4 @@
-<ADSWorkspace Revision="3" Version="100">
+<ADSWorkspace Revision="5" Version="100">
     <Workspace Name="">
         <LibraryDefs Name="lib.defs" />
         <ConfigFile Name="de_sim.cfg" />
@@ -44,12 +44,32 @@
         <Data_Files Name="modified_Gysel_sch_data\logFile.txt" />
         <Data_Files Name="real_modified_Gysel.ds" />
         <Data_Files Name="real_modified_Gysel_data\logFile.txt" />
-        <Cell Name="Modified Gysel Topology_lib:real_modified_Gysel" />
         <Cell Name="Modified Gysel Topology_lib:test_res" />
         <Dataset Name="test_res.ds" />
         <Data_Files Name="test_res.ds" />
         <Data_Files Name="test_res_data\logFile.txt" />
-        <Data_Files Name="test_res_data\spare_removal.txt" />
         <Cell Name="Modified Gysel Topology_lib:ideal_modified_Gysel" />
+        <Data_Display Name="ideal_modified_Gysel.dds" />
+        <Data_Display Name="real_modified_Gysel2.dds" />
+        <Data_Display Name="test_res.dds" />
+        <Dataset Name="ideal_modified_Gysel.ds" />
+        <Dataset Name="real_modified_Gysel2.ds" />
+        <Data_Files Name="ideal_modified_Gysel.ds" />
+        <Data_Files Name="ideal_modified_Gysel_data\logFile.txt" />
+        <Data_Files Name="real_modified_Gysel2.ds" />
+        <Data_Files Name="real_modified_Gysel2_data\logFile.txt" />
+        <Data_Files Name="real_modified_Gysel_data\spare_removal.txt" />
+        <Cell Name="Modified Gysel Topology_lib:real_modified_Gysel2" />
+        <Substrate Name="Modified Gysel Topology_lib:substrate1.subst" />
+        <Log Name="readegs.log" />
+        <Dataset Name="real_modified_Gysel2_MomUW_a.ds" />
+        <Data_Files Name="real_modified_Gysel2_MomUW_a.ds" />
+        <Dataset Name="real_modified_Gysel2_MomUW.ds" />
+        <Data_Files Name="real_modified_Gysel2_MomUW.ds" />
+        <Cell Name="Modified Gysel Topology_lib:Gysel_EM_CoSim" />
+        <Dataset Name="Gysel_EM_CoSim.ds" />
+        <Data_Files Name="Gysel_EM_CoSim.ds" />
+        <Data_Files Name="Gysel_EM_CoSim_data\logFile.txt" />
+        <Data_Display Name="Gysel_EM_CoSim.dds" />
     </Workspace>
 </ADSWorkspace>

@@ -6,16 +6,18 @@ MCURVE:Curve1  N__3 N__24 Subst="MSub1" W=2.5 mm Angle=90 Radius=3.42 mm
 MCURVE:Curve2  N__24 N__23 Subst="MSub1" W=2.5 mm Angle=90 Radius=3.42 mm 
 MTEE_ADS:Tee3  N__23 N__26 N__2 Subst="MSub1" W1=2.5 mm W2=1.52 mm W3=0.6 mm 
 MTEE_ADS:Tee5  N__3 N__31 N__8 Subst="MSub1" W1=2.5 mm W2=1.52 mm W3=0.6 mm 
-R:R5  N__7 N__33 R=50 Ohm Noise=yes 
-Short:TL8  N__4 N__25 Mode=0 SaveCurrent=no
-L:L3  N__13 N__36 L=L2 nH R=6.283*0*L2 Noise=yes  
-C:C3  N__1 N__34 C=C2 pF 
+R:R5  P17 P16 R=50 Ohm Noise=yes 
+MLIN2:TL8  N__4 P17 Subst="MSub1" W=1 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+L:L3  P12 P13 L=L2 nH R=6.283*0*L2 Noise=yes  
+C:C3  P14 P15 C=C2 pF 
 
-C2=0.2533/L2
+C1=0.2533/L1
 
-Z_opt1=35.4882 opt{ 20 to 100 }
+L1=0.674444 opt{ 0.25 to 2.2 }
 
 L2=0.497905 opt{ 0.25 to 2.2 }
+
+C2=0.2533/L2
 MLIN2:TL1  N__27 N__26 Subst="MSub1" W=1.52 mm L=4.87 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
 MLIN2:TL2  N__16 N__31 Subst="MSub1" W=1.52 mm L=4.87 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
 model MSub1 MSUB H=0.508 mm Er=2.2 Mur=1 Cond=5.8e7 Hu=1e+33 mm T=0.035 mm TanD=0.0009 Rough=0.02 mil DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
@@ -24,18 +26,16 @@ MTEE_ADS:Tee7  N__16 N__11 N__15 Subst="MSub1" W1=1.52 mm W2=0.85 mm W3=0.6 mm
 MCURVE:Curve3  N__12 N__19 Subst="MSub1" W=0.85 mm Angle=90 Radius=2.57 mm 
 MCURVE:Curve4  N__11 N__0 Subst="MSub1" W=0.85 mm Angle=90 Radius=2.57 mm 
 MTEE_ADS:Tee8  N__19 N__0 N__22 Subst="MSub1" W1=0.85 mm W2=0.85 mm W3=1.7 mm 
-MLIN2:TL3  N__17 N__22 Subst="MSub1" W=1.7 mm L=0.58 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
-Short:TL21  N__6 N__28 Mode=0 SaveCurrent=no
-R:R7  N__40 N__5 R=50 Ohm Noise=yes 
-C:C7  N__44 N__20 C=C1 pF 
-Short:TL14  N__9 N__35 Mode=0 SaveCurrent=no
-MGAP:Gap10  N__37 N__21 Subst="MSub1" W=0.6 mm S=0.5 mm 
-L:L7  N__29 N__42 L=L1 nH R=6.283*0*L2 Noise=yes  
-Port:TermG2  N__9 0 Num=2 Z=50 Ohm Noise=yes 
-Short:TL19  N__38 N__21 Mode=0 SaveCurrent=no
-C:C8  N__38 N__10 C=C1 pF 
-L:L8  N__37 N__21 L=L1 nH R=6.283*0*L2 Noise=yes  
-Port:TermG4  N__17 0 Num=1 Z=50 Ohm Noise=yes 
+MLIN2:TL3  P1 N__22 Subst="MSub1" W=1.7 mm L=1.43 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL21  P3 P11 Subst="MSub1" W=1.52 mm L=4 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+R:R7  P23 P22 R=50 Ohm Noise=yes 
+C:C7  P6 P7 C=C1 pF 
+MLIN2:TL14  P2 P7 Subst="MSub1" W=1.52 mm L=4 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+L:L7  P4 P5 L=L1 nH R=6.283*0*L2 Noise=yes  
+Port:TermG2  P2 0 Num=2 Z=50 Ohm Noise=yes 
+C:C8  P10 P11 C=C1 pF 
+L:L8  P8 P9 L=L1 nH R=6.283*0*L2 Noise=yes  
+Port:TermG4  P1 0 Num=1 Z=50 Ohm Noise=yes 
 S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
 SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
 
@@ -50,53 +50,47 @@ OutputPlan:SP1_Output \
 
 #load "python","LinearCollapse"
 Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
-Short:TL4  N__13 N__2 Mode=0 SaveCurrent=no
-MGAP:Gap1  N__13 N__36 Subst="MSub1" W=0.6 mm S=0.5 mm 
-Short:TL5  N__1 N__36 Mode=0 SaveCurrent=no
-MGAP:Gap2  N__1 N__34 Subst="MSub1" W=0.6 mm S=0.5 mm 
-Short:TL6  N__33 N__34 Mode=0 SaveCurrent=no
-Short:TL7  N__25 N__7 Mode=0 SaveCurrent=no
-MGAP:Gap3  N__33 N__7 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL4  P12 N__2 Subst="MSub1" W=0.6 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
 VIAGND:V1  N__4 Subst="MSub1" D=0.5 mm T=0.0035 mm Rho=1.0 W=1 mm 
-L:L6  N__18 N__30 L=L2 nH R=6.283*0*L2 Noise=yes  
-C:C6  N__43 N__41 C=C2 pF 
-Short:TL9  N__32 N__39 Mode=0 SaveCurrent=no
-Short:TL10  N__5 N__41 Mode=0 SaveCurrent=no
-Short:TL11  N__39 N__40 Mode=0 SaveCurrent=no
-Short:TL12  N__43 N__30 Mode=0 SaveCurrent=no
-MLIN2:TL13  N__18 N__8 Subst="MSub1" W=0.6 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
-MGAP:Gap4  N__43 N__41 Subst="MSub1" W=0.6 mm S=0.5 mm 
-MGAP:Gap5  N__5 N__40 Subst="MSub1" W=0.6 mm S=0.5 mm 
-MGAP:Gap6  N__18 N__30 Subst="MSub1" W=0.6 mm S=0.5 mm 
+L:L6  P18 P19 L=L2 nH R=6.283*0*L2 Noise=yes  
+C:C6  P20 P21 C=C2 pF 
+MLIN2:TL9  N__32 P23 Subst="MSub1" W=1 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL13  P18 N__8 Subst="MSub1" W=0.6 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
 VIAGND:V2  N__32 Subst="MSub1" D=0.5 mm T=0.0035 mm Rho=1.0 W=1 mm 
-Short:TL16  N__35 N__20 Mode=0 SaveCurrent=no
-Short:TL17  N__44 N__42 Mode=0 SaveCurrent=no
-Short:TL18  N__29 N__14 Mode=0 SaveCurrent=no
-MGAP:Gap7  N__44 N__20 Subst="MSub1" W=0.6 mm S=0.5 mm 
-Short:TL22  N__37 N__15 Mode=0 SaveCurrent=no
-MGAP:Gap9  N__29 N__42 Subst="MSub1" W=0.6 mm S=0.5 mm 
-Short:TL20  N__28 N__10 Mode=0 SaveCurrent=no
-MGAP:Gap11  N__38 N__10 Subst="MSub1" W=0.6 mm S=0.5 mm 
-Port:TermG5  N__6 0 Num=3 Z=50 Ohm Noise=yes 
+MLIN2:TL18  P4 N__14 Subst="MSub1" W=0.6 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL22  P8 N__15 Subst="MSub1" W=0.6 mm L=0.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+Port:TermG5  P3 0 Num=3 Z=50 Ohm Noise=yes 
 OptimGoal:OptimGoal5 Expr="dB(S(1,1))" SimInstanceName="SP1" Weight=1.0 \
 IndepVar[1]="freq" \
 SpecLimitLine[1]="OptimGoal5_limit1" 
-SpecLimitLine:"OptimGoal5_limit1" Type="LessThan" Max=-15 Weight=1.0 \
+SpecLimitLine:"OptimGoal5_limit1" Type="LessThan" Max=-20 Weight=1.0 \
 IndepVar[1]="freq" IndepMin[1]=7.5 GHz IndepMax[1]=12.5 GHz 
 OptimGoal:OptimGoal3 Expr="dB(S(2,2))" SimInstanceName="SP1" Weight=1.0 \
 IndepVar[1]="freq" \
 SpecLimitLine[1]="OptimGoal3_limit1" 
-SpecLimitLine:"OptimGoal3_limit1" Type="LessThan" Max=-15 Weight=1.0 \
-IndepVar[1]="freq" IndepMin[1]=9 GHz IndepMax[1]=11 GHz 
+SpecLimitLine:"OptimGoal3_limit1" Type="LessThan" Max=-20 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=7.5 GHz IndepMax[1]=12.5 GHz 
 OptimGoal:OptimGoal4 Expr="dB(S(3,2))" SimInstanceName="SP1" Weight=1.0 \
 IndepVar[1]="freq" \
 SpecLimitLine[1]="OptimGoal4_limit1" 
-SpecLimitLine:"OptimGoal4_limit1" Type="LessThan" Max=-15 Weight=1.0 \
+SpecLimitLine:"OptimGoal4_limit1" Type="LessThan" Max=-20 Weight=1.0 \
 IndepVar[1]="freq" IndepMin[1]=7.5 GHz IndepMax[1]=12.5 GHz 
 
-Optim:"Optim1" OptimType="hybrid" ErrorForm="L2" SAProgressReport=0 MaxIters=100 P=2 DesiredError=0.0 StatusLevel=4 FinalAnalysis="None" NormalizeGoals=yes SetBestValues=yes SaveSolns=yes SaveGoals=yes SaveOptimVars=no UpdateDataset=yes SaveNominal=no SaveAllIterations=no UseAllOptVars=yes UseAllGoals=yes SaveCurrentEF=no InitialTempControlMode=0 SANumTrialsPerIter=10 NumShootsPerIter=20 SATempControlAlpha=0.8 CoranaSkip=0.0 EnableCockpit=yes NormalizeError=yes SaveAllTrials=no UseAdvTermCriteria=no CostRelativeTol=1.0e-8 LimitOfContSmallImprovement=5 
+Optim:"Optim1" OptimType="hybrid" ErrorForm="L2" SAProgressReport=0 MaxIters=50 P=2 DesiredError=0.0 StatusLevel=4 FinalAnalysis="None" NormalizeGoals=yes SetBestValues=yes SaveSolns=yes SaveGoals=yes SaveOptimVars=no UpdateDataset=yes SaveNominal=no SaveAllIterations=no UseAllOptVars=yes UseAllGoals=yes SaveCurrentEF=no InitialTempControlMode=0 SANumTrialsPerIter=10 NumShootsPerIter=20 SATempControlAlpha=0.8 CoranaSkip=0.0 EnableCockpit=yes NormalizeError=yes SaveAllTrials=no UseAdvTermCriteria=no CostRelativeTol=1.0e-8 LimitOfContSmallImprovement=5 
 
-
-L1=0.674444 opt{ 0.25 to 2.2 }
-
-C1=0.2533/L1
+MGAP:Gap5  P22 P23 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MGAP:Gap4  P20 P21 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MGAP:Gap6  P18 P19 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MGAP:Gap11  P10 P11 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL19  P10 P9 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MGAP:Gap10  P8 P9 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MGAP:Gap3  P16 P17 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL6  P16 P15 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MGAP:Gap2  P14 P15 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL5  P14 P13 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MGAP:Gap1  P12 P13 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MGAP:Gap7  P6 P7 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL17  P6 P5 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MGAP:Gap9  P4 P5 Subst="MSub1" W=0.6 mm S=0.5 mm 
+MLIN2:TL10  P22 P21 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL12  P20 P19 Subst="MSub1" W=0.6 mm L=0.1 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 

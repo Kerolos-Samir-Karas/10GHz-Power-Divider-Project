@@ -3,80 +3,15 @@ hpeesofsim (*) 610.shp Aug 20 2024, MINT version 5
     (64-bit windows built: Tue Aug 20, 2024 21:40:41 +0000)
 
 
-***** Simulation started at Wed Dec  9 23:04:31 2026
+***** Simulation started at Thu Dec 10 19:22:46 2026
       Running on host: "Kerolos-Samir"
       In Directory: "C:\Year3\1st semester\Transmission Lines\10GHz Power Divider Project\Modified Gysel Topology\data"
-      Process ID: 19356
+      Process ID: 13004
 
 
-OPTIM Optim1[1] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=(0->50)
-Optim1: Seed = 1264836655
+SP SP1[1] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>   freq=(5 GHz->15 GHz)
 
-SP Optim1[1].SP1[0] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=0  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #0:
-  CurrentEF: 0.0287939742603726
-  Optimization variables:
-    L1 = 1
-    L2 = 1
-    Z_opt1 = 41.0986
-
-SP Optim1[1].SP1[1] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=1  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #1:
-  CurrentEF: 0.00200850574134168
-  Optimization variables:
-    L1 = 674.9437108187469e-03
-    L2 = 497.1407609116227e-03
-    Z_opt1 = 35.52775714705559
-
-SP Optim1[1].SP1[16] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=16  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #16:
-  CurrentEF: 0.0020084844201571
-  Optimization variables:
-    L1 = 674.9248307494362e-03
-    L2 = 496.7351366101366e-03
-    Z_opt1 = 35.51118952127995
-
-SP Optim1[1].SP1[22] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=22  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #22:
-  CurrentEF: 0.00200847542727701
-  Optimization variables:
-    L1 = 674.197765974458e-03
-    L2 = 498.8008352115509e-03
-    Z_opt1 = 35.49359972329186
-
-SP Optim1[1].SP1[30] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=30  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #30:
-  CurrentEF: 0.00200846262118208
-  Optimization variables:
-    L1 = 674.6573105291692e-03
-    L2 = 497.0099657526637e-03
-    Z_opt1 = 35.49823706729268
-
-SP Optim1[1].SP1[40] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=40  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #40:
-  CurrentEF: 0.00200845659566969
-  Optimization variables:
-    L1 = 674.5915437705021e-03
-    L2 = 497.9727305232833e-03
-    Z_opt1 = 35.49816330099505
-
-SP Optim1[1].SP1[47] <Modified Gysel Topology_lib:ideal_modified_Gysel:schematic>  optIter=47  freq=(5 GHz->15 GHz)
-
-Iteration/Trial #47:
-  CurrentEF: 0.0020084473454767
-  Optimization variables:
-    L1 = 674.4441331424709e-03
-    L2 = 497.9045365201035e-03
-    Z_opt1 = 35.48821442738905
-Random optimizer ends after 50 trials and 1538 evaluations with EF=2.008e-03
-Optim1[1] reached the iteration limit. 
 
 Resource usage:
-  Total stopwatch time     =  5822.09 seconds.
+  Total stopwatch time     =     2.44 seconds.
 

@@ -1,0 +1,5 @@
+jobName=EmPpMsgs
+jobType=emprep
+designName=Modified Gysel Topology_lib:real_modified_Gysel2:layout
+ruleFilePath=
+addInfo="EM preprocessor messages displayed as DRC errors"

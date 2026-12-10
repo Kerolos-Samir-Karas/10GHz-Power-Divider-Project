@@ -1,0 +1,13 @@
+<!DOCTYPE Materials>
+<Materials>
+    <Conductors>
+        <Conductor thermal_conductivity="" thermal_conductivity_in_z="" mur_imag="" tc2="" electron_path="" tc1="" name="Copper" heat_capacity="" tnom="" parmtype="1" mur_real="1" imag="" real="5.8e7 Siemens/m"/>
+    </Conductors>
+    <Dielectrics>
+        <Dielectric highfreq="1 THz" thermal_conductivity="" thermal_conductivity_in_z="" mur_imag="" er_loss="0.0035" electron_path="" er_real="10.2" loss_type="1" name="Rogers_RO3010" heat_capacity="" mur_real="1" valuefreq="10.0 GHz" lowfreq="1 KHz" er_imag=""/>
+        <Dielectric highfreq="1 THz" thermal_conductivity="" thermal_conductivity_in_z="" mur_imag="" er_loss="" electron_path="" er_real="2.2" loss_type="1" name="RO5880" heat_capacity="" mur_real="1" valuefreq="1 GHz" lowfreq="1 KHz" er_imag=""/>
+    </Dielectrics>
+    <Semiconductors/>
+    <Superconductors/>
+    <roughness/>
+</Materials>

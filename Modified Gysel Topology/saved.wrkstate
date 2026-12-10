@@ -1,8 +1,5 @@
 <!DOCTYPE SaveWorkspaceState>
 <SaveWorkspaceState>
-    <Windows>
-        <Layout x1="244" cell="real_modified_Gysel2" lib="Modified Gysel Topology_lib" width="1536" height="816" geom="1,0,1,245,146,1536,816,1920,1080" view="layout" y1="108"/>
-        <DDS name="test_res.dds"/>
-    </Windows>
+    <Windows/>
     <MainWindowTab tab="1"/>
 </SaveWorkspaceState>
