@@ -1,0 +1,17 @@
+
+hpeesofsim (*) 610.shp Aug 20 2024, MINT version 5
+    (64-bit windows built: Tue Aug 20, 2024 21:40:41 +0000)
+
+
+***** Simulation started at Thu Dec 10 06:16:44 2026
+      Running on host: "Kerolos-Samir"
+      In Directory: "C:\Year3\1st semester\Transmission Lines\10GHz Power Divider Project\Modified Gysel Topology\data"
+      Process ID: 24880
+
+
+SP SP1[1] <Modified Gysel Topology_lib:real_modified_Gysel2:schematic>   freq=(5 GHz->15 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     2.71 seconds.
+

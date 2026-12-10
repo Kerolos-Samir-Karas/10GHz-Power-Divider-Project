@@ -1,0 +1,18 @@
+(nil
+    spare_node_list(5)
+       (
+            "N__14"
+            "N__16"
+            "N__52"
+            "N__56"
+            "N__59"
+        )
+    spare_inst_list(5)
+       (
+            "R1"
+            "TL32"
+            "TL33"
+            "V1"
+            "V2"
+        )
+)

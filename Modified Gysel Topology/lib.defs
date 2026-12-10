@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE Modified#20Gysel#20Topology_lib Modified${__SPACE}Gysel${__SPACE}Topology_lib
+ASSIGN Modified#20Gysel#20Topology_lib libMode shared

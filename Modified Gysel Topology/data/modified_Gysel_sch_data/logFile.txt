@@ -1,0 +1,42 @@
+
+hpeesofsim (*) 610.shp Aug 20 2024, MINT version 5
+    (64-bit windows built: Tue Aug 20, 2024 21:40:41 +0000)
+
+
+***** Simulation started at Tue Dec  8 19:26:45 2026
+      Running on host: "Kerolos-Samir"
+      In Directory: "C:\Year3\1st semester\Transmission Lines\10GHz Power Divider Project\Modified Gysel Topology\data"
+      Process ID: 13376
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 4
+
+
+OPTIM Optim1[1] <Modified Gysel Topology_lib:modified_Gysel_sch:schematic>  optIter=(0->50)
+Optim1: Seed = 1405763867
+
+SP Optim1[1].SP1[0] <Modified Gysel Topology_lib:modified_Gysel_sch:schematic>  optIter=0  freq=(5 GHz->15 GHz)
+
+Iteration/Trial #0:
+  CurrentEF: 1.96065958548831
+  Optimization variables:
+    Z_opt1 = 41.0986
+    Z_opt2 = 57.2372
+    Z_opt3 = 47.407
+    Z_opt4 = 57.2372
+
+SP Optim1[1].SP1[1] <Modified Gysel Topology_lib:modified_Gysel_sch:schematic>  optIter=1  freq=(5 GHz->15 GHz)
+
+Iteration/Trial #1:
+  CurrentEF: 0.837736482709492
+  Optimization variables:
+    Z_opt1 = 100
+    Z_opt2 = 20
+    Z_opt3 = 20
+    Z_opt4 = 137.5772745395175e+27
+Random optimizer ends after 50 trials and 2741 evaluations with EF=8.377e-01
+Optim1[1] reached the iteration limit. 
+
+Resource usage:
+  Total stopwatch time     =   630.09 seconds.
+

@@ -1,0 +1,45 @@
+
+hpeesofsim (*) 610.shp Aug 20 2024, MINT version 5
+    (64-bit windows built: Tue Aug 20, 2024 21:40:41 +0000)
+
+
+***** Simulation started at Thu Dec 10 00:58:36 2026
+      Running on host: "Kerolos-Samir"
+      In Directory: "C:\Year3\1st semester\Transmission Lines\10GHz Power Divider Project\Modified Gysel Topology\data"
+      Process ID: 27160
+
+
+5 spare nodes and 5 spare devices are removed.
+The details can be found in file 'C:\Year3\1st semester\Transmission Lines\10GHz Power Divider Project\Modified Gysel Topology\data\real_modified_Gysel_data\spare_removal.txt'.
+
+
+SP SP1[1] <Modified Gysel Topology_lib:real_modified_Gysel:schematic>   freq=(5 GHz->15 GHz)
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.003000) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W3' in `Tee12'
+
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.002040) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W1' in `Tee11'
+
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.003000) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W3' in `Tee11'
+
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.002040) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W1' in `Tee9'
+
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.003000) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W3' in `Tee9'
+
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(0.003000) < MinRecommendValue(0.000020) OR UserValue > MaxRecommendValue(0.002000) for 'W3' in `Tee7'
+
+
+
+
+Resource usage:
+  Total stopwatch time     =     2.82 seconds.
+
